@@ -40,3 +40,5 @@ Now, perform the same steps for the LAN interface.
 * Type _n_ to not configure the DHCP server.
 * Type _n_ to not revert to HTTP.
 * If done correctly, the IP addresses for both interfaces should be configured.
+
+Before moving on, type _8_ in the "Enter an option" field and ping google.com. If the ping performs successfully, then the connectivity has been established correctly.
