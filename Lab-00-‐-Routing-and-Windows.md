@@ -15,3 +15,28 @@ When booting up fw01, the first step is to assign the WAN and LAN interfaces to 
 * Type _y_ when prompted to proceed.
 * * After each step, make sure you press ENTER.
 * If done correctly, the WAN and LAN interfaces should now be assigned to em0 and em1 respectively.
+
+The next step is to assign IP addresses to the interfaces. This is achieved by performing the following:
+
+* Type _2_ in the "Enter an option" field.
+* Type _1_ to configure the WAN interface.
+* Type _n_ to not configure the WAN interface via DHCP.
+* Enter the appropriate IPv4 address.
+* Enter the appropriate subnet mask.
+* Enter the appropriate upstream gateway address.
+* Type _n_ to not configure DHCP6.
+* Press ENTER to skip configuration of the WAN IPv6 address.
+* Type _n_ to not revert to HTTP.
+* If done correctly, the IP addresses for the WAN interface should be configured.
+
+Now, perform the same steps for the LAN interface.
+
+* Type _2_ in the "Enter an option" field.
+* Type _2_ to configure the LAN interface.
+* Enter the appropriate IPv4 address.
+* Enter the appropriate subnet mask.
+* Press ENTER to not configure an upstream gateway address.
+* Press ENTER to not configure an IPv6 address.
+* Type _n_ to not configure the DHCP server.
+* Type _n_ to not revert to HTTP.
+* If done correctly, the IP addresses for both interfaces should be configured.
