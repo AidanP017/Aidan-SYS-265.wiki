@@ -42,3 +42,7 @@ Now, perform the same steps for the LAN interface.
 * If done correctly, the IP addresses for both interfaces should be configured.
 
 Before moving on, type _8_ in the "Enter an option" field and ping google.com. If the ping performs successfully, then the connectivity has been established correctly.
+
+**Setting Up wks01**
+
+Next, we will configure wks01 by setting up a local named administrator account and assigning IP information. 
