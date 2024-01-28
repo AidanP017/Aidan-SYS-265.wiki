@@ -120,7 +120,7 @@ Now, we will configure the IP, DNS, and user information for the mgmt01 workstat
 * In the command line, type _sconfig_.
 * Edit the IP, DNS, and user information in a similar manner that you did on ad01.
 * In the Server Configuration menu, type _1_ to change the domain/workgroup settings.
-* Type _W_ to join the workstation to a workgroup.
+* Type _D_ to join the workstation to a domain.
 * Enter the domain.
 * Restart the system to apply changes.
 
@@ -135,4 +135,15 @@ Now, we will configure the IP, DNS, and user information for the mgmt01 workstat
 * Go to **Manage > Add Servers**.
 * Under DNS, search for the ad01 workstation by its hostname and add it to the list of managed servers.
 * * Make sure the ad01 workstation has already been joined to the domain.
-* 
+
+To add new named users, take the following steps:
+
+* In Server Manager, go to **Tools > Active Directory Users and Computers**.
+* Go to *"name of your domain > Users**.
+* Right-click and select **New > User**.
+* Enter the user information and password.
+
+To add the user to a group, take the following steps:
+
+* In the same location, right-click and select **Add to a group...*
+* Enter the name of the group in the box below.
