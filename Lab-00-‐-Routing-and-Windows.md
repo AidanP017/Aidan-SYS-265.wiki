@@ -123,3 +123,16 @@ Now, we will configure the IP, DNS, and user information for the mgmt01 workstat
 * Type _W_ to join the workstation to a workgroup.
 * Enter the domain.
 * Restart the system to apply changes.
+
+* In Server Manager, go to **Manage > Add Roles and Features**.
+* Proceed through the wizard until you reach the Features tab.
+* Install the following features under **Remote Server Administration Tools**:
+* * Role Administration Tools
+* * * AD DS and AD LDS Tools
+* * * DHCP Server Tools
+* * * DNS Server Tools
+* * * File Services Tools
+* Go to **Manage > Add Servers**.
+* Under DNS, search for the ad01 workstation by its hostname and add it to the list of managed servers.
+* * Make sure the ad01 workstation has already been joined to the domain.
+* 
