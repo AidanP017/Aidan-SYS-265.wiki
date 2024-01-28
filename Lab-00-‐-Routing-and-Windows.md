@@ -110,4 +110,4 @@ Next, we will install the active directory (AD) using Powershell.
 * Then, create a new forest associated with your domain name using the following command: Install-ADDSForest -DomainName "name of your domain"_
 * Input and confirm your password.
 * Type _A_ for Yes to All prompts.
-* 
+* After the installations complete and the system reboots, enter the command _whoami_ to verify that you are the domain account of your domain.
