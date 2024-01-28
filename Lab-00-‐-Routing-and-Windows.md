@@ -68,3 +68,11 @@ Now, when signed into the new user, we will configure the IP information.
 * Right-click on the network and select **Properties**.
 * Highlight IPv4 and select **Properties**.
 * Assign the appropriate IP and DNS information. Then click OK.
+
+Next, change the hostname of the system.
+
+* Click the Start icon and type _this pc_.
+* * Right-click on it and select **Properties**.
+* Under "Computer name, domain, and workgroup settings", click on **Change settings**.
+* Click on **Change**.
+* Enter the new hostname, click OK, and apply changes.
