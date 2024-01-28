@@ -139,7 +139,7 @@ Now, we will configure the IP, DNS, and user information for the mgmt01 workstat
 To add new named users, take the following steps:
 
 * In Server Manager, go to **Tools > Active Directory Users and Computers**.
-* Go to *"name of your domain > Users**.
+* Go to **"name of your domain > Users**.
 * Right-click and select **New > User**.
 * Enter the user information and password.
 
@@ -147,3 +147,13 @@ To add the user to a group, take the following steps:
 
 * In the same location, right-click and select **Add to a group...**
 * Enter the name of the group in the box below.
+
+To create DNS records, take the following steps:
+
+* Go to **Tools > DNS**.
+* Under **Reverse Lookup Zones**, add a new primary IPv4 zone.
+* Assign 10.0.5 as the network ID.
+* Finish the wizard.
+* Under **Forward Lookup Zones > "name of your domain**, right-click and select **New Host (A or AAAA)...**
+* * Enter the appropriate host IP and name.
+* * Check off **Create associated pointer (PTR) record.
