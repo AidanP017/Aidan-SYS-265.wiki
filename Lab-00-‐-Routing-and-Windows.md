@@ -45,4 +45,26 @@ Before moving on, type _8_ in the "Enter an option" field and ping google.com. I
 
 **Setting Up wks01**
 
-Next, we will configure wks01 by setting up a local named administrator account and assigning IP information. 
+Next, we will configure wks01 by setting up a local named administrator account and assigning IP information.
+
+To set up a new local named administrator, take the following steps:
+
+* Click the Start icon and type _lusrmgr.msc_.
+* In the Users folder, right-click and select **New User...**
+* Give the user a name and password.
+* Right-click on the new user and select **Properties**.
+* Navigate to **Member Of > Add...**
+* Enter the location followed by _Administrators_ in the box below and click OK.
+* Apply changes.
+
+Now, when signed into the new user, we will configure the IP information.
+
+* Click the Start icon and type _control panel_.
+* Click on **Network and Internet**.
+* Click on **Connect to a network**.
+* Click on **Network & Internet settings**.
+* Click on **Status**.
+* Click on **Change adapter options**.
+* Right-click on the network and select **Properties**.
+* Highlight IPv4 and select **Properties**.
+* Assign the appropriate IP and DNS information. Then click OK.
