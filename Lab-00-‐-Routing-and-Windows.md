@@ -102,3 +102,12 @@ First, we will configure the IP, DNS, and user information for the workstation.
 * Type _4_ to return to the main menu.
 * Type _2_ to change the computer name.
 * Enter the desired computer name and restart the workstation to apply changes.
+
+Next, we will install the active directory (AD) using Powershell.
+
+* In the command line, type _powershell_.
+* Type _Install-WindowsFeature AD-Domain-Services -IncludeManagementTools_ to install AD.
+* Then, create a new forest associated with your domain name using the following command: Install-ADDSForest -DomainName "name of your domain"_
+* Input and confirm your password.
+* Type _A_ for Yes to All prompts.
+* 
