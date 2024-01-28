@@ -145,5 +145,5 @@ To add new named users, take the following steps:
 
 To add the user to a group, take the following steps:
 
-* In the same location, right-click and select **Add to a group...*
+* In the same location, right-click and select **Add to a group...**
 * Enter the name of the group in the box below.
