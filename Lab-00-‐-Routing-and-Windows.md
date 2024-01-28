@@ -76,3 +76,12 @@ Next, change the hostname of the system.
 * Under "Computer name, domain, and workgroup settings", click on **Change settings**.
 * Click on **Change**.
 * Enter the new hostname, click OK, and apply changes.
+
+Finally, we will access our firewall from a browser to finish its configuration.
+
+* Enter the link associated with your firewall and login.
+* Complete the setup process.
+* Enter in the information for your hostname, domain, and primary DNS server.
+* Make sure the box to block RFC1918 private networks is unchecked.
+
+Once done, if you are able to ping your default gateway, then connectivity has been established correctly.
