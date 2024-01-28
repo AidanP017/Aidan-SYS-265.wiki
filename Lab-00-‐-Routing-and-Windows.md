@@ -2,7 +2,7 @@
 
 In this lab, we built a server environment consisting of a routed network as well as introduced the systems required for their management.
 
-**Setting Up fw01**
+**Setting Up FW01**
 
 The fw01 interface represents the firewall of the network and combines it with a pfSense router and the default gateway. These will need to be configured firsthand so that traffic can be routed accordingly between the private and public network. Make sure that before starting to configure fw01, access the settings and add a LAN network adapter for local connectivity. If needed, reference the "Environment Setup" lab from SYS-255 for steps on configuring fw01: https://github.com/AidanP017/Aidan-SYS-255/wiki/Lab-01-%E2%80%90-Environment-Setup
 
@@ -43,7 +43,7 @@ Now, perform the same steps for the LAN interface.
 
 Before moving on, type _8_ in the "Enter an option" field and ping google.com. If the ping performs successfully, then the connectivity has been established correctly.
 
-**Setting Up wks01**
+**Setting Up WKS01**
 
 Next, we will configure wks01 by setting up a local named administrator account and assigning IP information.
 
@@ -86,7 +86,7 @@ Finally, we will access our firewall from a browser to finish its configuration.
 
 Once done, if you are able to ping your default gateway, then connectivity has been established correctly.
 
-**Setting Up ad01**
+**Setting Up AD01**
 
 First, we will configure the IP, DNS, and user information for the workstation.
 
@@ -110,4 +110,16 @@ Next, we will install the active directory (AD) using Powershell.
 * Then, create a new forest associated with your domain name using the following command: Install-ADDSForest -DomainName "name of your domain"_
 * Input and confirm your password.
 * Type _A_ for Yes to All prompts.
-* After the installations complete and the system reboots, enter the command _whoami_ to verify that you are the domain account of your domain.
+
+After the installations complete and the system reboots, enter the command _whoami_ to verify that you are the domain account of your domain.
+
+**Setting Up MGMT01**
+
+Now, we will configure the IP, DNS, and user information for the mgmt01 workstation.
+
+* In the command line, type _sconfig_.
+* Edit the IP, DNS, and user information in a similar manner that you did on ad01.
+* In the Server Configuration menu, type _1_ to change the domain/workgroup settings.
+* Type _W_ to join the workstation to a workgroup.
+* Enter the domain.
+* Restart the system to apply changes.
