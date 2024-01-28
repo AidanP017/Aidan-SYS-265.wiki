@@ -85,3 +85,20 @@ Finally, we will access our firewall from a browser to finish its configuration.
 * Make sure the box to block RFC1918 private networks is unchecked.
 
 Once done, if you are able to ping your default gateway, then connectivity has been established correctly.
+
+**Setting Up ad01**
+
+First, we will configure the IP, DNS, and user information for the workstation.
+
+* Enter the command _sconfig_.
+* Type _8_ to change the network settings.
+* Select the network adapter by specifying the number from the list.
+* Type _1_ to edit the network adapter address.
+* Type _S_ to configure a static IP address.
+* Enter the desired IP, subnet mask, and default gateway.
+* Type _2_ to edit the DNS server settings.
+* Enter the desired DNS server.
+* Ignore configuring an alternate DNS server.
+* Type _4_ to return to the main menu.
+* Type _2_ to change the computer name.
+* Enter the desired computer name and restart the workstation to apply changes.
