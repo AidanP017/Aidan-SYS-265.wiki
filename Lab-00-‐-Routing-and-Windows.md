@@ -167,3 +167,13 @@ To create DNS records, take the following steps:
 * _Test-NetConnection champlain.edu -TraceRoute -Hops 3_ --> Tests the network connection over 3 hops to champlain.edu and shows the trace route information.
 * _tracert -h 3 champlain.edu_ --> Traces the route over 3 hops to champlain.edu.
 * _Get-DnsServerResourceRecord -ZoneName "name of reverse lookup zone" -ComputerName "name of your AD server" --RRType Ptr_ --> Outputs the PTR records under DNS including hostnames, timestamps, time-to-live, and other relevant record data.
+
+**Terms**
+
+Server Core - According to linkedin.com, Server Core is a installation option for Windows servers that only installs the minimal, essential components needed to run certain server roles and features. Unlike Server with Desktop Experience, Server Core does not include Server Manager or a graphical user interface (GUI), meaning that it can only be managed through the command line or PowerShell. Server Core requires less disk space and is more efficient as well as is more secure and has a reduced attack surface than Server with Desktop Experience, however its limited usability and greater need for management do cause drawbacks.
+[Source: https://www.linkedin.com/advice/1/what-benefits-drawbacks-using-server#:~:text=Server%20Core%20is%20a%20minimal,%2C%20PowerShell%2C%20or%20remote%20tools.]
+
+_sconfig_ - According to learn.microsoft.com, the _sconfig_ command refers to a server configuration tool that is used to configure and manage a Windows server. Namely, the command allows the user to configure network, active directory, domain, and other operating system information. This command is useful when needing to configure or troubleshoot a single server. However, it may not be as reliable when configuring or troubleshooting on a larger scale.
+[Source: https://learn.microsoft.com/en-us/windows-server/administration/server-core/server-core-sconfig]
+
+SCSI Controller - 
