@@ -156,4 +156,14 @@ To create DNS records, take the following steps:
 * Finish the wizard.
 * Under **Forward Lookup Zones > "name of your domain**, right-click and select **New Host (A or AAAA)...**
 * * Enter the appropriate host IP and name.
-* * Check off **Create associated pointer (PTR) record.
+* * Check off **Create associated pointer (PTR) record**.
+
+**Other Relevant Commands**
+
+* _Get-ADComputer -Filter *_ --> Outputs the active directory records including DNS information.
+* _Get-ADUser -filter 'Name -like "your name*"' -Properties MemberOf_ --> Outputs the active directory users associated with the domain and displays related information.
+* _Get-DnsClientServerAddress_ --> Outputs the network adapters associated with DNS records and displays appropriate addresses.
+* _Get-DnsServerResourceRecord -ZoneName "name of your domain" -ComputerName "name of your AD server" --RRType A_ --> Outputs the type A records under DNS including hostnames, timestamps, time-to-live, and other relevant record data.
+* _Test-NetConnection champlain.edu -TraceRoute -Hops 3_ --> Tests the network connection over 3 hops to champlain.edu and shows the trace route information.
+* _tracert -h 3 champlain.edu_ --> Traces the route over 3 hops to champlain.edu.
+* _Get-DnsServerResourceRecord -ZoneName "name of reverse lookup zone" -ComputerName "name of your AD server" --RRType Ptr_ --> Outputs the PTR records under DNS including hostnames, timestamps, time-to-live, and other relevant record data.
