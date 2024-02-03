@@ -106,3 +106,17 @@ To capture packets from nmon01 to web01, take the following steps:
 * SSH into web01 from PowerShell in nmon01.
 * Run the following command:
 * * _sudo tcpdump -i ens192 port 161 -c10 -AAA_
+
+**Topics**
+
+Simple Network Management Protocol (SNMP) - According to manageengine.com, the Simple Network Management Protocol (SNMP) is a protocol that exists in the application layer and is part of the TCP/IP suite that exchanges management information between network devices. SNMP contains a manager and an agent that communicate about implemented network devices and collect management information from the database respectively. Most professional-grade network tools usually come bundled with SNMP, namely the agent programs.
+
+* [Source: https://www.manageengine.com/network-monitoring/what-is-snmp.html]
+
+Community String - a
+
+* [Source: 
+
+tcpdump command - a
+
+* [Source: 
