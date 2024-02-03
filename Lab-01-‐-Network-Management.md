@@ -27,6 +27,6 @@ Once done, make sure that you can use PuTTY or PowerShell to ssh into your nmon0
 
 Then, run the following commands to output some of the SNMP values from fw01:
 
-* _nslookup <IP of firewall>_
-* _snmpwalk -Os -c <nane of community string> -v2c <fw01-yourfirstname> system_
-
+* _nslookup "IP of firewall"_
+* _snmpwalk -Os -c "nane of community string" -v2c "fw01-yourfirstname" system_
+* * Exclude the quotation marks in the commands.
