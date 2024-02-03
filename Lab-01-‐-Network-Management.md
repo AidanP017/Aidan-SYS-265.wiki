@@ -58,3 +58,5 @@ Next, we will install SNMPD on web01. But first, we will create a backup of the 
 * Add port 161/udp to the firewall for SNMPD and reload it.
 * * _firewall-cmd --zone=public --add-port=161/udp --permanent_
 * * _firewall-cmd --reload_
+
+From nmon01, query web01 in a manner similar to how you did with fw01.
