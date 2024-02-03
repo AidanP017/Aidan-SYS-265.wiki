@@ -60,3 +60,13 @@ Next, we will install SNMPD on web01. But first, we will create a backup of the 
 * * _firewall-cmd --reload_
 
 From nmon01, query web01 in a manner similar to how you did with fw01.
+
+**How to Install the SNMP Service on ad01 Using Server Manager on mgmt01**
+
+To install the SNMP service on ad01 using Server Manager on mgmt01, take the following steps:
+
+* On mgmt01, open Server Manager.
+* Click on **Manage > Add Roles and Features**.
+* Select ad01 as the server in the **Server Selection** tab.
+* Select SNMP Service in the **Features** tab.
+* Install the service.
