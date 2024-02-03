@@ -51,3 +51,10 @@ Next, we will install SNMPD on web01. But first, we will create a backup of the 
 **view all included .1 80**
 
 **access myROGroup "" any noauth exact all none none**
+
+* Now, we will start the SNMPD service and verify that it is active.
+* * _systemctl start snmpd_
+* * _systemctl status snmpd_
+* Add port 161/udp to the firewall for SNMPD and reload it.
+* * _firewall-cmd --zone=public --add-port=161/udp --permanent_
+* * _firewall-cmd --reload_
