@@ -70,3 +70,12 @@ To install the SNMP service on ad01 using Server Manager on mgmt01, take the fol
 * Select ad01 as the server in the **Server Selection** tab.
 * Select SNMP Service in the **Features** tab.
 * Install the service.
+
+**How to Install SNMP Tools on mgmt01**
+
+To install SNMP tools on mgmt01, take the following steps:
+
+* In Server Manager, go to **Manage > Add Roles and Features**.
+* Select mgmt01 as the server in the **Server Selection** tab.
+* Select SNMP Tools within **Remote Server Administration Tools > Feature Administration Tools**.
+* Install the tools.
