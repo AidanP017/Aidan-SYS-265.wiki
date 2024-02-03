@@ -90,3 +90,9 @@ To enable remote management on ad01, take the following steps:
 * Run the following command in the Documents folder of your admin user's directory:
 * * _Set-NetFirewallRule -DisplayGroup "Remote Event Log Management" -Enabled True_
 
+Now, adjust the security properties in the Computer Management settings for ad01 through Server Manager to add your community string and limit queries to users on nmon01.
+
+* Go to **Services and Applications > Services**.
+* In the Services tab, right-click on SNMP Service and go to Properties.
+* Go to the Security tab and add your community string and add your nmon01 workstation to the box below.
+* Apply your changes and restart the service.
