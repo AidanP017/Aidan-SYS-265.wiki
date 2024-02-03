@@ -113,9 +113,9 @@ Simple Network Management Protocol (SNMP) - According to manageengine.com, the S
 
 * [Source: https://www.manageengine.com/network-monitoring/what-is-snmp.html]
 
-Community String - a
+Community String - According to dnsstuff.com, a community string is an important component of SNMP security that allows key information about network devices to be accessed. It also allows statistics stored within a router or other devices to be accessed as well as contains user credentials that are delivered alongside a GET request. There are three types of community strings---Read-only, Read-write, and SNMP trap---which determine how data is extracted from devices as well as how configurations of said devices are altered.
 
-* [Source: 
+* [Source: https://www.dnsstuff.com/snmp-community-string]
 
 tcpdump command - a
 
