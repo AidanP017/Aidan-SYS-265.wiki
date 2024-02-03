@@ -96,3 +96,6 @@ Now, adjust the security properties in the Computer Management settings for ad01
 * In the Services tab, right-click on SNMP Service and go to Properties.
 * Go to the Security tab and add your community string and add your nmon01 workstation to the box below.
 * Apply your changes and restart the service.
+
+From nmon01, query ad01 in a manner similar to how you did with fw01 and web01.
+
