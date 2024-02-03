@@ -117,6 +117,6 @@ Community String - According to dnsstuff.com, a community string is an important
 
 * [Source: https://www.dnsstuff.com/snmp-community-string]
 
-tcpdump command - a
+_tcpdump_ - According to ibm.com, the _tcpdump_ command refers to a network analyzer tool that prints the headers of packets on an interface that correspond to the boolean expression. By dumping the traffic on a network, the command will return packets that are "received by filter" or counted regardless of whether or not they matched the filter expression, as well as "dropped by kernel" or dropped due to limited buffer space.
 
-* [Source: 
+* [Source: https://www.ibm.com/docs/en/aix/7.2?topic=t-tcpdump-command]
