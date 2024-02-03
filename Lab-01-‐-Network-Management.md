@@ -25,3 +25,8 @@ Now, go ahead and configure nmon01 for IP information, DNS, hostname, joining th
 
 Once done, make sure that you can use PuTTY or PowerShell to ssh into your nmon01 account from a remote workstation (say mgmt01). Then, run the following command to install the SNMP client: _sudo yum install net-snmp-utils_
 
+Then, run the following commands to output some of the SNMP values from fw01:
+
+* _nslookup <IP of firewall>_
+* _snmpwalk -Os -c <nane of community string> -v2c <fw01-yourfirstname> system_
+
