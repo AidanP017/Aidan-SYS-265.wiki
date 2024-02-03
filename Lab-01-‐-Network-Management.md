@@ -30,3 +30,21 @@ Then, run the following commands to output some of the SNMP values from fw01:
 * _nslookup "IP of firewall"_
 * _snmpwalk -Os -c "nane of community string" -v2c "fw01-yourfirstname" system_
 * * Exclude the quotation marks in the commands.
+
+**Install SNMPD on web01**
+
+Next, we will install SNMPD on web01. But first, we will create a backup of the snmpd.conf file since the original file no longer suits its purpose. To do this, take the following steps:
+
+* Using the _tar_ command, create a backup archive for the snmpd.conf file that will move the file to that location.
+* * _tar -cvf backup.tar /etc/snmp/snmpd.conf_
+* Using the _cd_ command, navigate to the /etc/snmp directory.
+* * _cd /etc/snmp_
+* Using the _vim_ or _nano_ command, edit the snmpd.conf file in the /etc/snmp directory.
+* * _vim snmpd.conf_
+* * _nano snmpd.conf_
+* Edit the file to contain only these four lines of text:
+
+**com2sec myNetwork "network IP" "name of community string"**
+**group myROGroup v2c myNetwork**
+**view all included .1 80**
+**access myROGroup "" any noauth exact all none none**
