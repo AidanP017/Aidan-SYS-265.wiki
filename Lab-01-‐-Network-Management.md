@@ -42,9 +42,12 @@ Next, we will install SNMPD on web01. But first, we will create a backup of the 
 * Using the _vim_ or _nano_ command, edit the snmpd.conf file in the /etc/snmp directory.
 * * _vim snmpd.conf_
 * * _nano snmpd.conf_
-* Edit the file to contain only these four lines of text:
+* Edit the file to contain only these four lines of text. Exclude any quotation marks:
 
 **com2sec myNetwork "network IP" "name of community string"**
+
 **group myROGroup v2c myNetwork**
+
 **view all included .1 80**
+
 **access myROGroup "" any noauth exact all none none**
