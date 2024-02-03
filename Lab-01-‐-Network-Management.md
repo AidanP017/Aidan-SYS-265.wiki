@@ -99,3 +99,10 @@ Now, adjust the security properties in the Computer Management settings for ad01
 
 From nmon01, query ad01 in a manner similar to how you did with fw01 and web01.
 
+**How to Capture Packets from nmon01 to web01**
+
+To capture packets from nmon01 to web01, take the following steps:
+
+* SSH into web01 from PowerShell in nmon01.
+* Run the following command:
+* * _sudo tcpdump -i ens192 port 161 -c10 -AAA_
