@@ -13,3 +13,10 @@ To configure fw01's SNMP service, take the following steps:
 * Select to bind the LAN interface.
 * Save your configurations.
 * At the top of the page to the right of **Services / SNMP**, click on the circular arrow symbol that says **Restart Service**.
+
+Now, go ahead and configure nmon01 for IP information, DNS, hostname, joining the domain, creating a named sudo user, and creating the appropriate DNS records. Reference the following entries for guidance:
+
+* https://github.com/AidanP017/Aidan-SYS-255/wiki/Lab-02-%E2%80%90-DNS-&-ADDS-Role
+* https://github.com/AidanP017/Aidan-SYS-255/wiki/Lab-03-%E2%80%90-Linux
+* https://github.com/AidanP017/Aidan-SYS-255/wiki/Securing-SSH
+* https://github.com/AidanP017/Aidan-SYS-255/wiki/Apache-Lab
