@@ -14,9 +14,14 @@ To configure fw01's SNMP service, take the following steps:
 * Save your configurations.
 * At the top of the page to the right of **Services / SNMP**, click on the circular arrow symbol that says **Restart Service**.
 
+**Setting Up nmon01**
+
 Now, go ahead and configure nmon01 for IP information, DNS, hostname, joining the domain, creating a named sudo user, and creating the appropriate DNS records. Reference the following entries for guidance:
 
 * https://github.com/AidanP017/Aidan-SYS-255/wiki/Lab-02-%E2%80%90-DNS-&-ADDS-Role
 * https://github.com/AidanP017/Aidan-SYS-255/wiki/Lab-03-%E2%80%90-Linux
 * https://github.com/AidanP017/Aidan-SYS-255/wiki/Securing-SSH
 * https://github.com/AidanP017/Aidan-SYS-255/wiki/Apache-Lab
+
+Once done, make sure that you can use PuTTY or PowerShell to ssh into your nmon01 account from a remote workstation (say mgmt01). Then, run the following command to install the SNMP client: _sudo yum install net-snmp-utils_
+
