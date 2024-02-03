@@ -79,3 +79,14 @@ To install SNMP tools on mgmt01, take the following steps:
 * Select mgmt01 as the server in the **Server Selection** tab.
 * Select SNMP Tools within **Remote Server Administration Tools > Feature Administration Tools**.
 * Install the tools.
+
+**How to Enable Remote Management on ad01**
+
+To enable remote management on ad01, take the following steps:
+
+* Start an interactive session on ad01 using mgmt01.
+* * _Enter-PSSession "name of server"_
+* * * Exclude the quotation marks in the name.
+* Run the following command in the Documents folder of your admin user's directory:
+* * _Set-NetFirewallRule -DisplayGroup "Remote Event Log Management" -Enabled True_
+
