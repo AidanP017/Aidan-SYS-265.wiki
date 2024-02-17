@@ -78,8 +78,8 @@ To enable the creation of home directories for SSH into docker01, take the follo
 * * _sudo realm permit --all_
 * Create a new file in this location to allow domain administrators to have Sudo privileges on docker01.
 * * _sudo vi /etc/sudoers.d/"name of new file"_
-* * Include this line of text at the top of the file.
+* * Include this line of text at the top of the file and save it.
 
 ![admins](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/dca405e8-85b6-4e0a-8da7-af9b5bfb60b6)
 
-* 
+* You should now be able to successfully log in remotely to docker01 from another machine with Sudo privileges.
