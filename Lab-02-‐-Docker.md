@@ -10,4 +10,5 @@ To configure an IP address on docker01, take the following steps:
 
 ![netplan config](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/8c9d0396-2e73-478d-9a6e-a41cfb03800b)
 
-* 
+* Save the changes made to the file.
+* Run the command _sudo netplan try_ to test the IP address changes before they are applied.
