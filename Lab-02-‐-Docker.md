@@ -83,3 +83,23 @@ To enable the creation of home directories for SSH into docker01, take the follo
 ![admins](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/dca405e8-85b6-4e0a-8da7-af9b5bfb60b6)
 
 * You should now be able to successfully log in remotely to docker01 from another machine with Sudo privileges.
+
+**How to Install Docker on docker01**
+
+To install Docker on docker01, take the following steps:
+
+* Update the packages list.
+* * _sudo apt update_
+* Install the packages that will allow **apt** to use packages over HTTPS.
+* * _sudo apt install apt-transport-https ca-certificates curl software-properties-common_
+* Add the GPG key for the official Docker repository to the system.
+* * _curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -_
+* Add the Docker repository to the APT sources.
+* * _sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"_
+* Verify that the installation will be linked to the Docker repository instead of the default Ubuntu repository.
+* * _apt-cache policy docker-ce_
+* * The output should look similar to this.
+
+![docker-ce](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/7749b4ac-e98a-4257-b53a-b769cb9c7e55)
+
+* 
