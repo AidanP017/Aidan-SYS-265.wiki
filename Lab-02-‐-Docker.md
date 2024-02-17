@@ -18,4 +18,6 @@ To configure an IP address on docker01, take the following steps:
 
 To change the hostname on docker01, take the following steps:
 
-* 
+* As root or a named sudo user, edit the file in **/etc/hostname** and type your desired hostname in place of whatever hostname is already entered within the file.
+* Edit the file in **/etc/hosts** and replace any occurrences of the old hostname with the new hostname.
+* Reboot the system and the hostname should be changed successfully.
