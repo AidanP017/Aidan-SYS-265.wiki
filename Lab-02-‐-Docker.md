@@ -102,4 +102,13 @@ To install Docker on docker01, take the following steps:
 
 ![docker-ce](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/7749b4ac-e98a-4257-b53a-b769cb9c7e55)
 
+* Install **Docker**.
+* * _sudo apt install docker-ce_
+* Verify that Docker is running.
+* * _sudo systemctl status docker_
+
+**How to Install Docker Compose on docker01**
+
+To install Docker Compose on docker01, take the following steps:
+
 * 
