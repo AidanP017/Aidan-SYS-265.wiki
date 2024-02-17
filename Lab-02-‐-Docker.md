@@ -21,3 +21,19 @@ To change the hostname on docker01, take the following steps:
 * As root or a named sudo user, edit the file in **/etc/hostname** and type your desired hostname in place of whatever hostname is already entered within the file.
 * Edit the file in **/etc/hosts** and replace any occurrences of the old hostname with the new hostname.
 * Reboot the system and the hostname should be changed successfully.
+
+**How to Add a New User and Change its Password in docker01**
+
+To add a new user in docker01, use the _useradd_ command followed by the name for the new user. To change its password, use the _passwd_ command followed by the name of the new user.
+
+**How to Grant Sudo Privileges to a User in docker01**
+
+To grant sudo privileges to a user in docker01, take the following steps:
+
+* Run the command _usermod aG_ followed by the name of the user.
+* Locate the **sudoers** file in the **/etc** directory and edit it.
+* At the bottom of the file, add the user and their privileges in a manner similar to this.
+
+![sudoers](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/8a2121a3-572d-4852-be1c-b00df60818cf)
+
+* 
