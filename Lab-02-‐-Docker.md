@@ -56,3 +56,21 @@ To join docker01 to the domain, take the following steps:
 * * _sudo realm join -U "name of administrative domain user" "domain name"_
 * Verify that docker01 has been joined to the domain.
 * * _realm list_
+
+**How to Enable the Creation of Home Directories for SSH into docker01**
+
+To enable the creation of home directories for SSH into docker01, take the following steps:
+
+* NOTE: IT IS HIGHLY ADVISED THAT YOU TAKE A SCREENSHOT BEFORE DOING THIS SINCE ERRORS IN THIS CONFIGURATION WILL BE DIFFICULT TO FIX!
+* Open the **mkhomedir** configuration file in a text editor.
+* * _sudo vi /usr/share/pam-configs/mkhomedir_
+* Edit the file like so and save your changes.
+
+![pam](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/cd488cb7-d13e-4295-8538-c670c4d04e15)
+
+* Restart **Pam**.
+* * _sudo pam-auth-update_
+* * Press the SPACEBAR key to check off **Create home directory on login**
+* * Press the ENTER key to finish the update.
+* Restart **SSSD**.
+* * 
