@@ -111,4 +111,7 @@ To install Docker on docker01, take the following steps:
 
 To install Docker Compose on docker01, take the following steps:
 
-* 
+* Run the command _sudo apt-get update_.
+* Install *Docker Compose**.
+* * _sudo apt-get install docker-compose-plugin
+* Verify the version of the plugin by running the command _docker compose version_.
