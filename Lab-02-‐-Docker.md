@@ -48,3 +48,11 @@ To join docker01 to the domain, take the following steps:
 * Disable and stop the running resolve configuration.
 * * _sudo systemctl disable systemd-resolved.service_
 * * _sudo systemctl stop systemd-resolved.service_
+* Edit the resolve configuration file and edit the nameserver to match the IP address of the DNS.
+* * _sudo vi /etc/resolv.conf_
+* Make sure the system can discover the domain.
+* * _sudo realm discover "domain name"_
+* Join docker01 to the domain and enter the password of the administrative domain user.
+* * _sudo realm join -U "name of administrative domain user" "domain name"_
+* Verify that docker01 has been joined to the domain.
+* * _realm list_
