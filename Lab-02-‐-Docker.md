@@ -112,6 +112,17 @@ To install Docker on docker01, take the following steps:
 To install Docker Compose on docker01, take the following steps:
 
 * Run the command _sudo apt-get update_.
-* Install *Docker Compose**.
-* * _sudo apt-get install docker-compose-plugin
+* Install **Docker Compose**.
+* * _sudo apt-get install docker-compose-plugin_
 * Verify the version of the plugin by running the command _docker compose version_.
+
+**How to Add a Port to the Firewall in docker01**
+
+To add a port to the firewall in docker01, take the following steps:
+
+* Run the command _sudo ufw allow "port #"/"protocol_.
+* * For example, _sudo ufw allow 24/tcp_
+* Enable the firewall.
+* * _sudo ufw enable_
+* Check the status of the firewall and verify that the port has been added.
+* * _sudo ufw status verbose_
