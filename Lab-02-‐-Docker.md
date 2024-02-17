@@ -36,4 +36,4 @@ To grant sudo privileges to a user in docker01, take the following steps:
 
 ![sudoers](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/8a2121a3-572d-4852-be1c-b00df60818cf)
 
-* 
+* Save the file and log in as the new user, then type _sudo -i_. If configured successfully, the new user should have sudo privileges.
