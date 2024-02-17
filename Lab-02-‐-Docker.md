@@ -37,3 +37,14 @@ To grant sudo privileges to a user in docker01, take the following steps:
 ![sudoers](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/8a2121a3-572d-4852-be1c-b00df60818cf)
 
 * Save the file and log in as the new user, then type _sudo -i_. If configured successfully, the new user should have sudo privileges.
+
+**How to Join docker01 to the Domain**
+
+To join docker01 to the domain, take the following steps:
+
+* Run the command _sudo do-release-upgrade_ to make sure that the packages are up to date.
+* Run the command _sudo apt-get update_.
+* Run the command _sudo apt install -y realmd libnss-sss libpam-sss sssd sssd-tools sssd-ad adcli samba-common-bin oddjob oddjob-mkhomedir packagekit_ to install the necessary packages.
+* Disable and stop the running resolve configuration.
+* * _sudo systemctl disable systemd-resolved.service_
+* * _sudo systemctl stop systemd-resolved.service_
