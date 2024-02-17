@@ -73,4 +73,13 @@ To enable the creation of home directories for SSH into docker01, take the follo
 * * Press the SPACEBAR key to check off **Create home directory on login**
 * * Press the ENTER key to finish the update.
 * Restart **SSSD**.
-* * 
+* * _sudo systemctl restart sssd_
+* Permit all users to access docker01.
+* * _sudo realm permit --all_
+* Create a new file in this location to allow domain administrators to have Sudo privileges on docker01.
+* * _sudo vi /etc/sudoers.d/"name of new file"_
+* * Include this line of text at the top of the file.
+
+![admins](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/dca405e8-85b6-4e0a-8da7-af9b5bfb60b6)
+
+* 
