@@ -2,7 +2,7 @@
 
 In this lab, we configured the docker01 workstation and installed Docker tools to configure containerization mechanisms.
 
-**How to Configure an IP Address on docker01**
+**How to Configure Network Information on docker01**
 
 To configure an IP address on docker01, take the following steps:
 
@@ -12,3 +12,10 @@ To configure an IP address on docker01, take the following steps:
 
 * Save the changes made to the file.
 * Run the command _sudo netplan try_ to test the IP address changes before they are applied.
+* Apply the changes and run the command _ip addr_ to verify that the changes were made successfully.
+
+**How to Change the Hostname on docker01**
+
+To change the hostname on docker01, take the following steps:
+
+* 
