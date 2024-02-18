@@ -126,3 +126,20 @@ To add a port to the firewall in docker01, take the following steps:
 * * _sudo ufw enable_
 * Check the status of the firewall and verify that the port has been added.
 * * _sudo ufw status verbose_
+
+**How to Install WordPress on docker01**
+
+To install WordPress on docker01, take the following steps:
+
+* Create a new directory in the home folder.
+* * _mkdir ~/wordpress-mysql_
+* Move into the new directory.
+* * _cd ~/wordpress-mysql_
+* Set up an application folder for the WordPress environment.
+* * _mkdir app_
+* Create a new file called **index.html** and edit it like so.
+* * _vi app/index.html_
+
+![wordpress index](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/20346925-70dc-4f6e-96cf-6ce90c52526b)
+
+* 
