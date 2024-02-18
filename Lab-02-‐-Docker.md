@@ -149,3 +149,10 @@ To install WordPress on docker01, take the following steps:
 ![docker-compose yml](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/f5cf9c2f-08ae-4de4-bb63-efe4c64a2985)
 
 * Save your edits to the file.
+* Run **Docker Compose** to bring up the WordPress environment.
+* * _docker compose up -d_
+* Verify that the containers are running and the ports have been mapped correctly.
+* * _docker ps_
+* Navigate to **http://"hostname of Docker VM":80** in a browser to access WordPress. If configured successfully, you should see a page that asks you to set the language.
+* Proceed through the installation and create a username and password.
+* When the installation completes, log in with your created credentials. You should now be able to view your dashboard.
