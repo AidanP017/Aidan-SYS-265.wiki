@@ -142,4 +142,10 @@ To install WordPress on docker01, take the following steps:
 
 ![wordpress index](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/20346925-70dc-4f6e-96cf-6ce90c52526b)
 
-* 
+* Save your edits to the file.
+* Create another file called **docker-compose.yml** that will be used to identify the attributes of the WordPress installation including the operating system, software, and database dependencies. Edit the file like so.
+* * _vi docker-compose.yml_
+
+![docker-compose yml](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/f5cf9c2f-08ae-4de4-bb63-efe4c64a2985)
+
+* Save your edits to the file.
