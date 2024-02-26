@@ -33,7 +33,7 @@ This lab will cover how to install and configure Drupal, an open-source platform
 * * Docker and Docker Compose installation
 * * Firewall configuration
 * DNS records are configured properly in Server Manager on mgmt01.
-* wks01 is up and running to verify connectivity to Drupal in a browser.
+* wks01 and/or mgmt01 is up and running to verify connectivity to Drupal in a browser.
 
 **Updating Packages**
 
