@@ -80,3 +80,29 @@ Once you have configured the MariaDB service, achieve the outputs of the followi
 
 **Installing PHP**
 
+Before creating the Drupal database, we will install and configure PHP. First, add and update the necessary repositories by running the following commands.
+
+* _apt-get install software-properties-common -y_
+* _add-apt-repository ppa:ondrej/php_
+* _apt update_
+
+Now, install PHP and its related contents.
+
+* _apt install php7.2 libapache2-mod-php7.2 php7.2-common php7.2-mbstring php7.2-xmlrpc php7.2-soap php7.2-gd php7.2-xml php7.2-intl php7.2-mysql php7.2-cli php7.2-zip php7.2-curl -y_
+
+Once the installation completes, restart all of the services. Select each service using the SPACEBAR key and press the ENTER key to restart them.
+
+Then, use a text editor to edit the following contents of the **php.ini** file located in the **/etc/php/7.2/apache2** directory.
+
+![docker project final reference screenshot 5](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/189599f3-fc43-4882-be09-0796bc4bf8cd)
+
+![docker project final reference screenshot 6](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/8d84c4a5-0054-4b70-8324-e8e36d0c7e45)
+
+![docker project final reference screenshot 7](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/71983c94-6da6-4404-8f81-571c9606751f)
+
+![docker project final reference screenshot 8](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/f76732d6-7691-4598-86a4-03c581b271b9)
+
+![docker project final reference screenshot 9](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/992a22b9-4f96-4328-a823-668e04bb4acd)
+
+![docker project final reference screenshot 10](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/d3767a69-ff88-4187-943b-ad8c108e77e4)
+
