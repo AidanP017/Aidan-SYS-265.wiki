@@ -116,7 +116,7 @@ Lastly, verify that PHP has been installed and configured correctly by pulling u
 
 **Creating the Drupal Database**
 
-We will now use MariaDB to create the Drupal database and its user credentials. Running the command _mysql -u root -p_, entering the following commands into the terminal:
+We will now use MariaDB to create the Drupal database and its user credentials. Running the command _mysql -u root -p_, enter the following commands into the terminal:
 
 ![docker project final reference screenshot 11](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/9638234b-057a-430f-a638-2a21843cd797)
 
