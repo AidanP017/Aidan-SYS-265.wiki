@@ -106,3 +106,6 @@ Then, use a text editor to edit the following contents of the **php.ini** file l
 
 ![docker project final reference screenshot 10](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/d3767a69-ff88-4187-943b-ad8c108e77e4)
 
+Lastly, verify that PHP has been installed and configured correctly by pulling up the created file in a browser.
+
+![docker project final screenshot 3](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/da7ddb10-71f2-4864-afb5-7147919538de)
