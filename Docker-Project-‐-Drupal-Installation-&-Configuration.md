@@ -43,7 +43,7 @@ It is highly recommended that you update and upgrade the system packages to thei
 
 First we will install Apache, which will be used to host and access our Drupal interface.
 
-Run the command _apt install apache2 -y_ to install Apache. Then enable, start, and verify its status.
+Run the command _apt install apache2 -y_ to install Apache. Then enable, start, and verify the status of the service.
 
 ![docker project final reference screenshot 1](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/7e0c3029-9d58-4642-a478-4cc8212dba85)
 
@@ -55,7 +55,7 @@ To verify that Apache is running, access it in a browser on wks01 by typing **ht
 
 Next we will install and configure MariaDB, which will be used to later set up our Drupal interface as well as the user credentials associated with it.
 
-Run the command _apt-get install mariadb-server mariadb-client -y_ to install MariaDB. Then enable, start, and verify its status.
+Run the command _apt-get install mariadb-server mariadb-client -y_ to install MariaDB. Then enable, start, and verify the status of the service.
 
 ![docker project final reference screenshot 2](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/41fdf49e-5605-4aa0-8677-948ff5dd0796)
 
