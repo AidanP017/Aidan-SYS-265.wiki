@@ -114,3 +114,14 @@ Lastly, verify that PHP has been installed and configured correctly by pulling u
 
 ![docker project final screenshot 3](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/da7ddb10-71f2-4864-afb5-7147919538de)
 
+**Creating the Drupal Database**
+
+We will now use MariaDB to create the Drupal database and its user credentials. Running the command _mysql -u root -p_, entering the following commands into the terminal:
+
+![docker project final reference screenshot 11](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/9638234b-057a-430f-a638-2a21843cd797)
+
+![docker project final reference screenshot 12](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/4317dd52-4800-4a7f-a43c-08d6f603a69d)
+
+![docker project final reference screenshot 13](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/a277229a-6ab0-4d7b-b92d-a32e9b58ee39)
+
+![docker project final reference screenshot 14](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/5478f0a8-ff39-41b1-9290-63fd6cac24c8)
