@@ -167,10 +167,15 @@ To start, navigate to the **/etc/apache2** directory and open up the **apache2.c
 
 ![image](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/0cb9f95a-a438-4cb1-8163-62265220af4c)
 
-Next, we will access the **.htaccess** file for Apache, PHP, and Drupal located in the **/var/www/html/drupal** directory. This file will likely be hidden when you run the _ls_ command in the directory, so use the _ls -a_ command to verify that the file is there by showing all files, including hidden files, in the directory. Once you have verified this, open the file in a text editor and check for two things.
+Next, we will access the **.htaccess** file for Apache, PHP, and Drupal located in the **/var/www/html/drupal** directory. This file will likely be hidden when you run the _ls_ command in the directory, so use the _ls -a_ command to verify that the file is there by showing all files, including hidden files, in the directory. Once you have verified this, open the file in a text editor and check for four things.
 
 * Is the mod_rewrite module enabled? This should be identifiable around line 57 in the file. Make sure it matches the image below.
 * Is RewriteEngine set to on? This should be visible around line 63 in the file. Make sure this also matches the image below. Remember to save all of your changes.
 
 ![image](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/bd3b1607-8e27-4da2-8ea3-a5a784497bc7)
+
+* Is the RewriteBase set to **/drupal**? This should be found on around line 112 in the file. Also, make sure that the line is uncommented so this is fully recognized.
+* Are the Drupal directives properly defined? Look for lines 129-132 which should match what is shown in the image below. Make sure to save all of your changes.
+
+![image](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/045a2820-f57c-420b-a191-addf4c33dbdc)
 
