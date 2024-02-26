@@ -179,3 +179,14 @@ Next, we will access the **.htaccess** file for Apache, PHP, and Drupal located 
 
 ![image](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/045a2820-f57c-420b-a191-addf4c33dbdc)
 
+Finally, verify that the rewrite_module module is visible when running _apachectl -M_.
+
+* If the module is visible, proceed beyond this part.
+* If the module is not visible, make sure to load it.
+* * _LoadModule rewrite_module modules/mod_rewrite.so AddModule mod_rewrite.c_
+* * Then rerun the command _a2enmod rewrite_
+* * Rerun the _apachectl -M_ command and verify that the module is now there.
+
+![image](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/c69e4c95-8a7b-42b3-b1f6-4229dbe5b25b)
+
+
