@@ -125,3 +125,21 @@ We will now use MariaDB to create the Drupal database and its user credentials. 
 ![docker project final reference screenshot 13](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/a277229a-6ab0-4d7b-b92d-a32e9b58ee39)
 
 ![docker project final reference screenshot 14](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/5478f0a8-ff39-41b1-9290-63fd6cac24c8)
+
+**Installing and Configuring Drupal**
+
+With the database created, we will now install the Drupal software. Download and extract Drupal into the appropriate directory.
+
+* _cd /tmp && wget https://ftp.drupal.org/files/projects/drupal-8.9.1.tar.gz_
+* _tar -zxvf drupal*.gz_
+* _sudo mv drupal-8.9.1 /var/www/html/drupal_
+
+Then, set the appropriate permissions for the software to function properly.
+
+* _sudo chown -R www-data:www-data /var/www/html/drupal/_
+* _sudo chmod -R 755 /var/www/html/drupal/_
+
+Now, create a configuration file called **drupal.conf** in the **/etc/apache2/sites-available** to specify which users will be able to access the software. Add the following lines of text.
+
+![docker project final reference screenshot 15](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/14ecf12e-57ec-4586-a6ae-1437b1197c5b)
+
