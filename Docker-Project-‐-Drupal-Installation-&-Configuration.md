@@ -74,4 +74,9 @@ Now, run the command _mysql_secure_installation_ to configure the MariaDB servic
 
 ![docker project final reference screenshot 4](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/4faa003d-ca6c-4e55-957e-9d2a5a661eda)
 
+Once you have configured the MariaDB service, achieve the outputs of the following commands.
+
 ![docker project final screenshot 2](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/0f122186-db18-4547-bddf-b46f9c64b4dd)
+
+**Installing PHP**
+
