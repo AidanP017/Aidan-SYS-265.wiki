@@ -189,4 +189,7 @@ Finally, verify that the rewrite_module module is visible when running _apachect
 
 ![image](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/c69e4c95-8a7b-42b3-b1f6-4229dbe5b25b)
 
+Restart Apache and go back to the Drupal dashboard. Refresh the tab and try to add content. If you have configured everything correctly, you should be able to successfully navigate to the page to add content as well as the other pages on the site.
+
+![image](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/0ecb4979-0b1e-42f8-b8bd-510fdb24bf64)
 
