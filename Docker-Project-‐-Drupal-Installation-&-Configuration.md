@@ -69,3 +69,8 @@ Now, run the command _mysql_secure_installation_ to configure the MariaDB servic
 * Type **Yes (y)** for disallowing root login remotely.
 * Type **Yes (y)** for removing the test database and access to it.
 * Type **Yes (y)** for reloading the privilege tables.
+
+![docker project final reference screenshot 3](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/8b05275d-256b-41e7-8020-d5ed43765516)
+
+![docker project final reference screenshot 4](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/4faa003d-ca6c-4e55-957e-9d2a5a661eda)
+
