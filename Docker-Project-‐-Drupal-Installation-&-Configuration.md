@@ -141,7 +141,7 @@ Then, set the appropriate permissions for the software to function properly.
 * _chown -R www-data:www-data /var/www/html/drupal/_
 * _chmod -R 755 /var/www/html/drupal/_
 
-Now, create a configuration file called **drupal.conf** in the **/etc/apache2/sites-available** to specify which users will be able to access the software. Add the following lines of text.
+Now, create a configuration file called **drupal.conf** in the **/etc/apache2/sites-available** directory to specify which users will be able to access the software. Add the following lines of text.
 
 ![docker project final reference screenshot 15](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/14ecf12e-57ec-4586-a6ae-1437b1197c5b)
 
