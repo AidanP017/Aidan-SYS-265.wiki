@@ -163,6 +163,14 @@ Now, complete the interactive installer, specifying the standard installation pr
 
 When you have reached this point, you may find yourself unable to fully access the site, including other pages as well as adding and managing content. In this case, you may be receiving 404 errors upon loading other pages. In order to troubleshoot this, we will need to make some changes to the configuration files.
 
-To start, navigate to the **/etc/apache2** directory and open up the **apache2.conf** file in a text editor. Then, look for the information about the directories and make sure that _AllowOverride All_ is specified for the **/var/www/html/drupal** directory. If something like below can not be found in the file, create a section for this directory.
+To start, navigate to the **/etc/apache2** directory and open up the **apache2.conf** file in a text editor. Then, look for the information about the directories and make sure that _AllowOverride All_ is specified for the **/var/www/html/drupal** directory. If something like below can not be found in the file, create a section for this directory. Make sure to save your changes.
 
 ![image](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/0cb9f95a-a438-4cb1-8163-62265220af4c)
+
+Next, we will access the **.htaccess** file for Apache, PHP, and Drupal located in the **/var/www/html/drupal** directory. This file will likely be hidden when you run the _ls_ command in the directory, so use the _ls -a_ command to verify that the file is there by showing all files, including hidden files, in the directory. Once you have verified this, open the file in a text editor and check for two things.
+
+* Is the mod_rewrite module enabled? This should be identifiable around line 57 in the file. Make sure it matches the image below.
+* Is RewriteEngine set to on? This should be visible around line 63 in the file. Make sure this also matches the image below. Remember to save all of your changes.
+
+![image](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/bd3b1607-8e27-4da2-8ea3-a5a784497bc7)
+
