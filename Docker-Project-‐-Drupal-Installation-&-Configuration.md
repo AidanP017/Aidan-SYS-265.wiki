@@ -158,3 +158,11 @@ Finally, restart Apache and navigate to **http://server_IP/drupal** in a browser
 Now, complete the interactive installer, specifying the standard installation profile and implementing the user credentials that you established when setting up the database. Once you have done so and completed the installation, you should be able to see the dashboard for Drupal.
 
 ![docker project final screenshot 4](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/7d75de48-d0c9-45c7-994b-8785656e0a47)
+
+**Configuring Configurations**
+
+When you have reached this point, you may find yourself unable to fully access the site, including other pages as well as adding and managing content. In this case, you may be receiving 404 errors upon loading other pages. In order to troubleshoot this, we will need to make some changes to the configuration files.
+
+To start, navigate to the **/etc/apache2** directory and open up the **apache2.conf** file in a text editor. Then, look for the information about the directories and make sure that _AllowOverride All_ is specified for the **/var/www/html/drupal** directory. If something like below can not be found in the file, create a section for this directory.
+
+![image](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/0cb9f95a-a438-4cb1-8163-62265220af4c)
