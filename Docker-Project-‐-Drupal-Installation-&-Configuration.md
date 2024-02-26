@@ -106,9 +106,9 @@ Then, use a text editor to edit the following contents of the **php.ini** file l
 
 ![docker project final reference screenshot 10](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/d3767a69-ff88-4187-943b-ad8c108e77e4)
 
-Lastly, create a file in the Apache root directory---**/var/www/html**---called **phpinfo.php** and type the following statement.
+Lastly, create a file in the Apache root directory---**/var/www/html**---called **phpinfo.php** and type the following statement:
 
-**<?php phpinfo(); ?>**
+![phpinfo](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/11733b9f-7787-4c1c-b22c-c0dcfd01ec33)
 
 Lastly, verify that PHP has been installed and configured correctly by pulling up the created file in a browser.
 
