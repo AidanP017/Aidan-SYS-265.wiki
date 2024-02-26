@@ -132,14 +132,29 @@ With the database created, we will now install the Drupal software. Download and
 
 * _cd /tmp && wget https://ftp.drupal.org/files/projects/drupal-8.9.1.tar.gz_
 * _tar -zxvf drupal*.gz_
-* _sudo mv drupal-8.9.1 /var/www/html/drupal_
+* _mv drupal-8.9.1 /var/www/html/drupal_
 
 Then, set the appropriate permissions for the software to function properly.
 
-* _sudo chown -R www-data:www-data /var/www/html/drupal/_
-* _sudo chmod -R 755 /var/www/html/drupal/_
+* _chown -R www-data:www-data /var/www/html/drupal/_
+* _chmod -R 755 /var/www/html/drupal/_
 
 Now, create a configuration file called **drupal.conf** in the **/etc/apache2/sites-available** to specify which users will be able to access the software. Add the following lines of text.
 
 ![docker project final reference screenshot 15](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/14ecf12e-57ec-4586-a6ae-1437b1197c5b)
 
+After doing so, enable the new configuration file so Apache can read it at the next restart.
+
+* _a2ensite drupal.conf_
+* _a2enmod rewrite_
+* _a2enmod env_
+* _a2enmod dir_
+* _a2enmod mime_
+
+Finally, restart Apache and navigate to **http://server_IP/drupal** in a browser on wks01. If configured successfully, you should be able to access the interactive installer for Drupal.
+
+![Drupal1](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/0c366e14-b322-416b-835f-47ef428ed51e)
+
+Now, complete the interactive installer, specifying the standard installation profile and implementing the user credentials that you established when setting up the database. Once you have done so and completed the installation, you should be able to see the dashboard for Drupal.
+
+![docker project final screenshot 4](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/7d75de48-d0c9-45c7-994b-8785656e0a47)
