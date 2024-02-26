@@ -12,3 +12,11 @@ This lab will cover how to install and configure Drupal, an open-source platform
 * Installed and configured Drupal.
 * Verified connectivity to Drupal in a browser on a separate workstation.
 
+**References**
+
+* https://www.arubacloud.com/tutorial/how-to-install-drupal-8-ubuntu-20.aspx
+* https://askubuntu.com/questions/726418/apache-2-4-12-using-virtual-host-on-var-www-drupal
+* https://www.drupal.org/forum/support/installing-drupal/2016-02-17/all-pages-getting-404-error
+* https://httpd.apache.org/docs/2.0/mod/mod_rewrite.html
+* https://www.drupal.org/docs/7/configuring-clean-urls/enable-clean-urls#enabling
+
