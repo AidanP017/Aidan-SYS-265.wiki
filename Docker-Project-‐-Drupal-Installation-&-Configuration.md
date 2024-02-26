@@ -51,3 +51,21 @@ To verify that Apache is running, access it in a browser on wks01 by typing **ht
 
 ![docker project final screenshot 1](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/cc768e67-3794-412c-8f1b-fe737e3f193e)
 
+**Installing and Configuring MariaDB**
+
+Next we will install and configure MariaDB, which will be used to later set up our Drupal interface as well as the user credentials associated with it.
+
+Run the command _apt-get install mariadb-server mariadb-client -y to install MariaDB. Then enable, start, and verify its status.
+
+![docker project final reference screenshot 2](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/41fdf49e-5605-4aa0-8677-948ff5dd0796)
+
+Now, run the command _mysql_secure_installation to configure the MariaDB service. Specify the following information:
+
+* Enter your root password.
+* Type **No (n)** for switching to unix socket authentication.
+* Type **Yes (y)** for changing the root password.
+* * Change your root password.
+* Type **Yes (y)** for removing anonymous users.
+* Type **Yes (y)** for disallowing root login remotely.
+* Type **Yes (y)** for removing the test database and access to it.
+* Type **Yes (y)** for reloading the privilege tables.
