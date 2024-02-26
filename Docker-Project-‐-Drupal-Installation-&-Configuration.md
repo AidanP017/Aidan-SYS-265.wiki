@@ -34,3 +34,20 @@ This lab will cover how to install and configure Drupal, an open-source platform
 * * Firewall configuration
 * DNS records are configured properly in Server Manager on mgmt01.
 * wks01 is up and running to verify connectivity to Drupal in a browser.
+
+**Updating Packages**
+
+It is highly recommended that you update and upgrade the system packages to their most recent, stable versions before installing Drupal itself. You can use the _apt-get_ command to update and upgrade the packages.
+
+**Installing Apache**
+
+First we will install Apache, which will be used to host and access our Drupal interface.
+
+Run the command _apt install apache2 -y_ to install Apache. Then enable, start, and verify its status.
+
+![docker project final reference screenshot 1](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/7e0c3029-9d58-4642-a478-4cc8212dba85)
+
+To verify that Apache is running, access it in a browser on wks01 by typing **http://server_IP** into the search bar.
+
+![docker project final screenshot 1](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/cc768e67-3794-412c-8f1b-fe737e3f193e)
+
