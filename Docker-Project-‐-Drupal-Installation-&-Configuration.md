@@ -193,3 +193,6 @@ Restart Apache and go back to the Drupal dashboard. Refresh the tab and try to a
 
 ![image](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/0ecb4979-0b1e-42f8-b8bd-510fdb24bf64)
 
+Now, let's create a basic page. Click on **Add Content** and select to create a basic page. Once you have done so, save your work and make sure it outputs in a similar manner to the image below.
+
+![image](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/6a058385-3b69-4b4e-b86f-6509b60f943f)
