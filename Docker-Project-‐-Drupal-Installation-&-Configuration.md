@@ -126,6 +126,8 @@ We will now use MariaDB to create the Drupal database and its user credentials. 
 
 ![docker project final reference screenshot 14](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/5478f0a8-ff39-41b1-9290-63fd6cac24c8)
 
+**NOTE:** Make sure you do not include the **<** and **>** marks when inputting your own information in the terminal.
+
 **Installing and Configuring Drupal**
 
 With the database created, we will now install the Drupal software. Download and extract Drupal into the appropriate directory.
