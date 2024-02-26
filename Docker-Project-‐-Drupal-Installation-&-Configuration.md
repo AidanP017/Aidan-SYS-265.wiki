@@ -20,3 +20,17 @@ This lab will cover how to install and configure Drupal, an open-source platform
 * https://httpd.apache.org/docs/2.0/mod/mod_rewrite.html
 * https://www.drupal.org/docs/7/configuring-clean-urls/enable-clean-urls#enabling
 
+**Build Documentation**
+
+* docker01 is configured correctly:
+* * IP address
+* * Hostname
+* * User configuration
+* * Grant sudo privileges
+* * DNS
+* * Domain
+* * SSH configuration
+* * Docker and Docker Compose installation
+* * Firewall configuration
+* DNS records are configured properly in Server Manager on mgmt01.
+* wks01 is up and running to verify connectivity to Drupal in a browser.
