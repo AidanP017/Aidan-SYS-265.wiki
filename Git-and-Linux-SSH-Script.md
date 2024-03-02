@@ -33,4 +33,39 @@ Using the _cat_ command like so, display the contents of the key file and copy t
 
 * _cat ~/.ssh/"name for private key file".pub_
 
-Now, go to your GitHub account to add the key that you created.
+Now, go to your GitHub account on a virtual machine with browser access to add the key that you created.
+
+* Go to Settings
+* Go to Access > SSH and GPG Keys
+* Click on New SSH Key
+* Title the key.
+* Paste the contents of the key file.
+* Click on Add SSH Key
+
+Back on docker01, rerun the following commands:
+
+* _eval "$(ssh-agent -s)"
+* _ssh-add ~/.ssh/"name for private key file"_
+
+Lastly, verify the SSH connectivity using the following command:
+
+* _ssh -T git@github.com_
+
+**How to Add, Commit, and Push Content for the Cloned GitHub Repository on docker01**
+
+To add, commit, and push content for the cloned GitHub repository on docker01, take the following steps:
+
+* Navigate to the directory of your cloned GitHub repository.
+* Create a file in a similar manner to be added to the repository.
+* * _echo "docker01 configuration" >> README.md_
+* Add the file to the repository.
+* * _git add ._
+* Check that the file has been added to the repository.
+* * _git status_
+* Configure your GitHub email address and username associated with your account.
+* * _git config user.email "your email address"_
+* * _git config user.name "your username"_
+* Commit the content and add a note.
+* * _git commit -m "added a README"_
+* Ensure that SSH is being used instead of HTTPS to connect to GitHub.
+* * _git
