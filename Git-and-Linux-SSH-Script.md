@@ -68,4 +68,8 @@ To add, commit, and push content for the cloned GitHub repository on docker01, t
 * Commit the content and add a note.
 * * _git commit -m "added a README"_
 * Ensure that SSH is being used instead of HTTPS to connect to GitHub.
-* * _git
+* * _git remote set-url origin git@github.com:"username"/"name of repository".git_
+* Push the content.
+* * _git push_
+
+In a browser, navigate to the Code page for your GitHub repository to verify that the new content has been added successfully.
