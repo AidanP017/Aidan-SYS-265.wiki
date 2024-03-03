@@ -75,3 +75,28 @@ To add, commit, and push content for the cloned GitHub repository on docker01, t
 In a browser, navigate to the Code page for your GitHub repository to verify that the new content has been added successfully.
 
 Also, in the event that you delete files locally, you can recover them by running the command _git checkout ._
+
+**How to Install Git and Clone the GitHub Repository With Content on web01**
+
+To install Git on web01, run the following command as a sudo user:
+
+* _yum install git_
+
+Now, clone the GitHub repository using the _git clone_ command like before. Then, inside of the directory, create two directories using the following command:
+
+* _mkdir -p linux/{public-keys,centos7}
+
+Navigate to the **linux/** directory and create a file within the **centos7/** directory called **secure-ssh.sh**. Then added the following text into the file, replacing "gmcyber" with your GitHub username.
+_____________________________________________________________________________________
+#secure-ssh.sh
+
+#author gmcyber
+
+#creates a new ssh user using $1 parameter
+
+#adds a public key from the local repo or curled from the remote repo
+
+#removes roots ability to ssh in
+
+echo "ALL YOUR CODE GOES HERE"
+_____________________________________________________________________________________
