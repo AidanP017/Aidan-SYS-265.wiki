@@ -84,7 +84,7 @@ To install Git on web01, run the following command as a sudo user:
 
 Now, clone the GitHub repository using the _git clone_ command like before. Then, inside of the directory, create two directories using the following command:
 
-* _mkdir -p linux/{public-keys,centos7}
+* _mkdir -p linux/{public-keys,centos7}_
 
 Navigate to the **linux/** directory and create a file within the **centos7/** directory called **secure-ssh.sh**. Then added the following text into the file, replacing "gmcyber" with your GitHub username.
 _____________________________________________________________________________________
@@ -100,3 +100,7 @@ ________________________________________________________________________________
 
 echo "ALL YOUR CODE GOES HERE"
 _____________________________________________________________________________________
+
+Now change the permissions for the file so that way it can be executed. Then push it.
+
+* _chmod +x centos7/secure-ssh.sh_
