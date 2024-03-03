@@ -73,3 +73,5 @@ To add, commit, and push content for the cloned GitHub repository on docker01, t
 * * _git push_
 
 In a browser, navigate to the Code page for your GitHub repository to verify that the new content has been added successfully.
+
+Also, in the event that you delete files locally, you can recover them by running the command _git checkout ._
