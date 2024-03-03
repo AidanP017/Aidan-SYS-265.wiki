@@ -44,7 +44,7 @@ Now, go to your GitHub account on a virtual machine with browser access to add t
 
 Back on docker01, rerun the following commands:
 
-* _eval "$(ssh-agent -s)"
+* _eval "$(ssh-agent -s)"_
 * _ssh-add ~/.ssh/"name for private key file"_
 
 Lastly, verify the SSH connectivity using the following command:
