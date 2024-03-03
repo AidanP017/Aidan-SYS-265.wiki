@@ -125,3 +125,7 @@ To create a user that can only login using the RSA keypair on docker01, take the
 * * _sudo chmod 700 /home/sys265/.ssh_
 * * _sudo chmod 600 /home/sys265/.ssh/authorized_keys_
 * * _sudo chown -R sys265:sys265 /home/sys265/.ssh_
+
+Now, back on web01, run this command to log in as the new user.
+
+* _ssh sys265@"hostname for docker01"_
