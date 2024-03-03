@@ -104,3 +104,9 @@ ________________________________________________________________________________
 Now change the permissions for the file so that way it can be executed. Then push it.
 
 * _chmod +x centos7/secure-ssh.sh_
+
+Then, add the keypair to your GitHub account and make sure that SSH is being used for connectivity.
+
+* _git remote set-url origin git@github.com:"username"/"name of repository".git_
+
+Add, commit, and push the content. And it should be visible on your GitHub page.
