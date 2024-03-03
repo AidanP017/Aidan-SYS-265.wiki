@@ -110,3 +110,18 @@ Then, add the keypair to your GitHub account and make sure that SSH is being use
 * _git remote set-url origin git@github.com:"username"/"name of repository".git_
 
 Add, commit, and push the content. And it should be visible on your GitHub page.
+
+**How to Create a User That can Only Login Using the RSA Keypair on docker01**
+
+To create a user that can only login using the RSA keypair on docker01, take the following steps:
+
+* Create the new user.
+* * _sudo useradd -m -d /home/sys265 -s /bin/bash sys265_
+* Create this directory.
+* * _sudo mkdir /home/sys265/.ssh_
+* Copy the RSA keypair from web01 into this new directory.
+* * _sudo cp SYS265/linux/public-keys/id_rsa.pub /home/sys265/.ssh/authorized_keys_
+* Change the permissions for the new directory.
+* * _sudo chmod 700 /home/sys265/.ssh_
+* * _sudo chmod 600 /home/sys265/.ssh/authorized_keys_
+* * _sudo chown -R sys265:sys265 /home/sys265/.ssh_
