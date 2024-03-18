@@ -26,6 +26,12 @@ To create an RSA key for passwordless SSH login through controller, take the fol
 * * _ssh-keygen -t ed25519 -C controller-aidan_
 * * Press the ENTER key three times, then the key will be created. Enter a passphrase.
 * Add the new key to the ssh-agent.
-* * _eval "$(ssh-agent -s)"_
+* * _eval $(ssh-agent)_
 * * _ssh-add ~/.ssh/"name for private key file"_
-* 
+* Set the lifetime of the key to 14400 seconds.
+* * _ssh-add -t 14400_
+* * Enter the passphrase that you created with the key.
+* Copy the public key to the other machines.
+* * _ssh-copy-id -i ~/.ssh/"name for public key file" -f user@host_
+
+Now using PuTTY or PowerShell, ssh into the users on the different hosts and verify that they can be logged into and elevated without passwords.
