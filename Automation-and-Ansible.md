@@ -35,3 +35,19 @@ To create an RSA key for passwordless SSH login through controller, take the fol
 * * _ssh-copy-id -i ~/.ssh/"name for public key file" -f user@host_
 
 Now using PuTTY or PowerShell, ssh into the users on the different hosts and verify that they can be logged into and elevated without passwords.
+
+**Creating an Ansible Playbook on controller**
+
+* Create a directory called **ansible/roles**.
+* * _mkdir -p ansible/roles_
+* Navigate to the new directory.
+* * _cd ansible/_
+* Create a file called **inventory.txt** that includes the hostname of a host.
+* Run a command on the playbook to test connectivity. Here are some examples:
+* * _ansible all -m ping -i inventory.txt_
+* * _ansible all -a id -i inventory.txt_
+* * _ansible all -a "systemctl status firewalld" -i inventory.txt_
+* If desired, you can also update the inventory file to categorize a certain host by type; something like this:
+
+![ansible webmin](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/c1bfd3f3-dbe7-4050-a6c3-f91fa9b19220)
+
