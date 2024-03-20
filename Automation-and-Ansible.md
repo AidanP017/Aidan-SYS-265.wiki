@@ -54,7 +54,7 @@ Now using PuTTY or PowerShell, ssh into the users on the different hosts and ver
 **Installing Ansible Galaxy on controller**
 
 * Run the following command to install Ansible Galaxy which is similar to Docker Hub and contains a number of Ansible scripts:
-* * _ansible-galaxy install semuadmin.webmin -p roles/_
+* * _ansible-galaxy install oufy.webmin -p roles/_
 * Verify the installation.
 * * _ls roles/_
 * 
