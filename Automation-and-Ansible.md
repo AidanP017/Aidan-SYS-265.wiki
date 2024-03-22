@@ -69,4 +69,4 @@ Now using PuTTY or PowerShell, ssh into the users on the different hosts and ver
 * Make sure that the appropriate VM allows the port 10000 for access to the website and restart it.
 * Back on the controller VM, navigate to the **/ansible** directory and run the command _ansible-playbook -i inventory.txt roles/webmin.yml_ to execute the playbook and install Webmin.
 * If everything was configured correctly, the playbook should execute successfully and install Webmin.
-* In a browser on the mgmt01 workstation, navigate to <name of VM with Webmin.name of domain:10000> and you should be able to access the Webmin dashboard.
+* In a browser on the mgmt01 workstation, navigate to "name of VM with Webmin.name of domain:10000" and you should be able to access the Webmin dashboard.
