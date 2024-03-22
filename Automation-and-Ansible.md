@@ -1,6 +1,6 @@
 **Overview**
 
-For this assignment, we TBD...
+For this assignment, we operated with automation practices as well as executed an ansible playbook in order to install the Webmin interface and monitor our ansible VMs plus other roles.
 
 **How to Install Ansible on controller VM**
 
