@@ -53,7 +53,7 @@ Now using PuTTY or PowerShell, ssh into the users on the different hosts and ver
 
 **Installing Ansible Galaxy on controller**
 
-* Run the following command to install Ansible Galaxy which is similar to Docker Hub and contains a number of Ansible scripts:
+* On the controller VM, run the following command to install Ansible Galaxy which is similar to Docker Hub and contains a number of Ansible scripts:
 * * _ansible-galaxy install semuadmin.webmin -p roles/_
 * Verify the installation.
 * * _ls roles/_
@@ -66,4 +66,7 @@ Now using PuTTY or PowerShell, ssh into the users on the different hosts and ver
 
 ![rocky reference](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/c4611112-295f-490e-81e4-2d72afb8c1ed)
 
-
+* Make sure that the appropriate VM allows the port 10000 for access to the website and restart it.
+* Back on the controller VM, navigate to the **/ansible** directory and run the command _ansible-playbook -i inventory.txt roles/webmin.yml_ to execute the playbook and install Webmin.
+* If everything was configured correctly, the playbook should execute successfully and install Webmin.
+* In a browser on the mgmt01 workstation, navigate to <name of VM with Webmin.name of domain:10000> and you should be able to access the Webmin dashboard.
