@@ -51,7 +51,7 @@ Now using PuTTY or PowerShell, ssh into the users on the different hosts and ver
 
 ![ansible webmin](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/c1bfd3f3-dbe7-4050-a6c3-f91fa9b19220)
 
-**Installing Ansible Galaxy on controller**
+**Installing and Configuring Ansible Galaxy on controller**
 
 * On the controller VM, run the following command to install Ansible Galaxy which is similar to Docker Hub and contains a number of Ansible scripts:
 * * _ansible-galaxy install semuadmin.webmin -p roles/_
