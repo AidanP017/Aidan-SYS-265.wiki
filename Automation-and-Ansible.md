@@ -70,3 +70,26 @@ Now using PuTTY or PowerShell, ssh into the users on the different hosts and ver
 * Back on the controller VM, navigate to the **/ansible** directory and run the command _ansible-playbook -i inventory.txt roles/webmin.yml_ to execute the playbook and install Webmin.
 * If everything was configured correctly, the playbook should execute successfully and install Webmin.
 * In a browser on the mgmt01 workstation, navigate to "name of VM with Webmin.name of domain:10000" and you should be able to access the Webmin dashboard.
+
+**How to Install the OpenSSH Server on mgmt01**
+
+To install the OpenSSH server on mgmt01, take the following steps:
+
+* Click on the Start icon and type in **Services**.
+* In the Services settings, locate and enable **Windows Update**. Then restart the VM.
+* Open up an administrative PowerShell prompt and enter the following command to install the OpenSSH server:
+* * _Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0_
+* Enable the service.
+* * _Start-Service sshd_
+* Set it to start up automatically on the VM.
+* * _Set-Service -Name sshd -StartupType 'Automatic'_
+
+**How to Set PowerShell as the Default Shell for SSH on mgmt01**
+
+To set PowerShell as the default shell for SSH on mgmt01, take the following steps:
+
+* In a PowerShell prompt, run the following commands:
+* * _Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true_
+* * _New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force_
+
+
