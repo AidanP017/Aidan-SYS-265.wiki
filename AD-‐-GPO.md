@@ -28,6 +28,8 @@ To manage Active Directory contents on ad01, you can reference these steps:
 * Run a command similar to this to add a new organizational unit:
 * * _New-ADOrganizationalUnit -Name "name for new organizational unit"_
 * Run a command similar to this to move objects to different organizational units or containers:
-* * _Move-ADObject -Identity 'paste ObjectGUID here' -TargetPath 'OU=name of organizational unit to move to,DC=name of domain"
+* * _Move-ADObject -Identity 'paste ObjectGUID here' -TargetPath 'OU=name of organizational unit to move to,DC=name of domain"_
 * * Note: If your domain name includes periods or separated words, specify multiple DC prefixes like the following:
 * * * _"DC=harry,DC=local"_
+* Run a command similar to this to delete an organizational unit:
+* * _Remove-ADOrganizationalUnit -Identity "OU=name of organizational unit to delete,DC=domain name"_
