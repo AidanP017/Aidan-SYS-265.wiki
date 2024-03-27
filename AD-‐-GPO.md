@@ -34,4 +34,20 @@ To manage Active Directory contents on ad01, you can reference these steps:
 * Run a command similar to this to delete an organizational unit:
 * * _Remove-ADOrganizationalUnit -Identity "OU=name of organizational unit to delete,DC=domain name"_
 
-**
+**How to Add a File Share for mgmt01**
+
+To add a file share for mgmt01, take the following steps:
+
+* In Server Manager, add the following features if not added already.
+* * Go to **Select Manage > Add Roles and Features**.
+* * Navigate to the Features tab within the wizard.
+* * Locate the following directory: Remote Server Administration Tools > Role Administration Tools > File Services Tools > File Server Resource Manager Tools.
+* * * Make sure each of the parts of the directory are checked off or selected.
+* * Navigate to the Confirmation tab and install these services.
+* Next, navigate to the **File and Storage Services > Shares** tab.
+* Right-click in the Shares box and select "New Share..."
+* In the File share profile box, select the "SMB Share - Quick" option.
+* Select mgmt01 as the share location, also making sure that "Select by volume" remains selected.
+* Specify the path for the share.
+* Name the share as desired.
+* Confirm the configurations and finish the wizard.
