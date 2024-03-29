@@ -51,3 +51,21 @@ To add a file share for mgmt01, take the following steps:
 * Specify the path for the share.
 * Name the share as desired.
 * Confirm the configurations and finish the wizard.
+
+**How to View and Search for Entries in the Event Viewer System Logs on wks01**
+
+To view entries in the Event Viewer System logs on wks01, you can perform the following:
+
+* Open the Event Viewer GUI.
+* Expand the directories on the left side until you locate the System logs.
+* * **Event Viewer (Local) > Windows Logs > System**
+
+Another way to view entries in the Event Viewer System logs is by opening PowerShell, entering the command _Get-EventLog, and typing in the name of the log that you would like to view---in this case **System**.
+
+To search for entries in the Event Viewer System logs, you can perform the following:
+
+* Open PowerShell.
+* Enter the command _Get-EventLog -LogName System -InstanceID "# of ID"_
+* * This command will display the contents of the System log in Event Viewer that correspond to the Interface ID that you provide. Here is an example of a potential output:
+
+![AD lab log](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/144da4bb-322a-4185-bf7c-a55862199405)
