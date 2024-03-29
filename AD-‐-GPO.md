@@ -60,7 +60,7 @@ To view entries in the Event Viewer System logs on wks01, you can perform the fo
 * Expand the directories on the left side until you locate the System logs.
 * * **Event Viewer (Local) > Windows Logs > System**
 
-Another way to view entries in the Event Viewer System logs is by opening PowerShell, entering the command _Get-EventLog, and typing in the name of the log that you would like to view---in this case **System**.
+Another way to view entries in the Event Viewer System logs is by opening PowerShell, entering the command _Get-EventLog_, and typing in the name of the log that you would like to view---in this case **System**.
 
 To search for entries in the Event Viewer System logs, you can perform the following:
 
@@ -69,3 +69,5 @@ To search for entries in the Event Viewer System logs, you can perform the follo
 * * This command will display the contents of the System log in Event Viewer that correspond to the Interface ID that you provide. Here is an example of a potential output:
 
 ![AD lab log](https://github.com/AidanP017/Aidan-SYS-265/assets/112411033/144da4bb-322a-4185-bf7c-a55862199405)
+
+Alternatively, you can search for entries in the Event Viewer GUI by selecting the **Find** option in the Actions pane on the right side and specifying the terms associated with what you would like to find.
