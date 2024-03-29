@@ -1,6 +1,6 @@
 **Overview**
 
-For this assignment, we configured Group Policy Objects (GPOs) within Active Directory (AD) on mgmt01 as well as deployed specific applications.
+For this assignment, we configured Group Policy Objects (GPOs) within Active Directory (AD) on mgmt01 as well as extended file shares.
 
 Before doing this assignment, it is necessary that OpenSSH services are installed and PowerShell is configured as the default shell for SSH on ad01.
 
