@@ -51,6 +51,15 @@ To add a file share for mgmt01, take the following steps:
 * Specify the path for the share.
 * Name the share as desired.
 * Confirm the configurations and finish the wizard.
+* To authorize certain users to access the share, right-click on your share and select **Properties**.
+* * In the Permissions tab, select **Customize permissions...**
+* * In the Share tab, select **Add** to add a new user to the share.
+* * Click on **Select a principal** and enter the username in the box below.
+* * Click on **Check Names** to verify the username and click on **OK**.
+* * Check off the permissions that you wish to apply to the user and click **OK**.
+* * Apply your changes and exit out of the Permissions tab.
+* * Apply your changes and exit out of the Properties tab.
+* To verify that the share is visible on mgmt01 or another Windows workstation like wks01 when logged in as the authorized users, open File Explorer and enter the remote path for the share in the search bar in the Network tab. If the share is visible, then the configurations were completed successfully.
 
 **How to View and Search for Entries in the Event Viewer System Logs on wks01**
 
