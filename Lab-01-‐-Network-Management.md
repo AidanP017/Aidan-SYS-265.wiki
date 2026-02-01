@@ -18,10 +18,10 @@ To configure fw01's SNMP service, take the following steps:
 
 Now, go ahead and configure nmon01 for IP information, DNS, hostname, joining the domain, creating a named sudo user, and creating the appropriate DNS records. Reference the following entries for guidance:
 
-* https://github.com/AidanP017/Aidan-SYS-255/wiki/Lab-02-%E2%80%90-DNS-&-ADDS-Role
-* https://github.com/AidanP017/Aidan-SYS-255/wiki/Lab-03-%E2%80%90-Linux
-* https://github.com/AidanP017/Aidan-SYS-255/wiki/Securing-SSH
-* https://github.com/AidanP017/Aidan-SYS-255/wiki/Apache-Lab
+* [DNS & ADDS Role](https://github.com/AidanP017/Aidan-SYS-255/wiki/Lab-02-%E2%80%90-DNS-&-ADDS-Role)
+* [Linux](https://github.com/AidanP017/Aidan-SYS-255/wiki/Lab-03-%E2%80%90-Linux)
+* [Securing SSH](https://github.com/AidanP017/Aidan-SYS-255/wiki/Securing-SSH)
+* [Apache](https://github.com/AidanP017/Aidan-SYS-255/wiki/Apache-Lab)
 
 Once done, make sure that you can use PuTTY or PowerShell to ssh into your nmon01 account from a remote workstation (say mgmt01). Then, run the following command to install the SNMP client: _sudo yum install net-snmp-utils_
 
@@ -111,12 +111,12 @@ To capture packets from nmon01 to web01, take the following steps:
 
 Simple Network Management Protocol (SNMP) - According to manageengine.com, the Simple Network Management Protocol (SNMP) is a protocol that exists in the application layer and is part of the TCP/IP suite that exchanges management information between network devices. SNMP contains a manager and an agent that communicate about implemented network devices and collect management information from the database respectively. Most professional-grade network tools usually come bundled with SNMP, namely the agent programs.
 
-* [Source: https://www.manageengine.com/network-monitoring/what-is-snmp.html]
+* [Source](https://www.manageengine.com/network-monitoring/what-is-snmp.html)
 
 Community String - According to dnsstuff.com, a community string is an important component of SNMP security that allows key information about network devices to be accessed. It also allows statistics stored within a router or other devices to be accessed as well as contains user credentials that are delivered alongside a GET request. There are three types of community strings---Read-only, Read-write, and SNMP trap---which determine how data is extracted from devices as well as how configurations of said devices are altered.
 
-* [Source: https://www.dnsstuff.com/snmp-community-string]
+* [Source](https://www.dnsstuff.com/snmp-community-string)
 
 _tcpdump_ - According to ibm.com, the _tcpdump_ command refers to a network analyzer tool that prints the headers of packets on an interface that correspond to the boolean expression. By dumping the traffic on a network, the command will return packets that are "received by filter" or counted regardless of whether or not they matched the filter expression, as well as "dropped by kernel" or dropped due to limited buffer space.
 
-* [Source: https://www.ibm.com/docs/en/aix/7.2?topic=t-tcpdump-command]
+* [Source](https://www.ibm.com/docs/en/aix/7.2?topic=t-tcpdump-command)
