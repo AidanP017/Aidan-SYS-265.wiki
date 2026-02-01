@@ -42,5 +42,6 @@ This wiki covers System Administration & Network Services II (SYS-265). This cou
 [AD ‐ GPO](https://github.com/AidanP017/Aidan-SYS-265/wiki/AD-%E2%80%90-GPO)
 
 ### Module 7: Final Project
+This team project involved creating a medium-sized enterprise from scratch for a client. Integration efforts were demonstrated to a client’s manager as part of user acceptance testing in a series of milestones and a final deliverable.
 
 [Enterprise Creation](https://github.com/InaFricke/SYS265FinalProject/wiki)
